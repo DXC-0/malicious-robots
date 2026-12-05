@@ -14,8 +14,6 @@ Updates are daily with everything that was detected the day before. IPs are also
 
 My Honeypots are exclusively under Linux and located in Europe. 
 
-For more information visit [dxc-0.fr](https://dxc-0.fr/)
-
 <br/>
 
 [![Capture-d-cran-du-2025-06-04-12-47-46.png](https://i.postimg.cc/DZVYrGZr/Capture-d-cran-du-2025-06-04-12-47-46.png)](https://postimg.cc/HJ22HVbn)
